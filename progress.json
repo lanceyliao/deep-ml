@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:05:11.941Z",
+  "generated_at": "2026-12-12T17:30:44.433Z",
   "items": {
     "problem:303": {
       "kind": "problem",
@@ -828,6 +828,19 @@
       "last_pushed_at": "2026-12-10T06:17:01.638Z",
       "language": "python",
       "lines": 74
+    },
+    "intuition:zoom-in": {
+      "kind": "intuition",
+      "id": "zoom-in",
+      "title": "Zoom in",
+      "difficulty": "easy",
+      "category": "Computer vision",
+      "url": "https://www.deep-ml.com/intuition/zoom-in",
+      "path": "intuition/zoom-in-zoom-in",
+      "first_solved_at": "2026-12-12T17:58:51.120Z",
+      "last_pushed_at": "2026-12-12T17:58:51.120Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
