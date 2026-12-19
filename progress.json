@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:06:04.837Z",
+  "generated_at": "2026-12-19T06:19:20.017Z",
   "items": {
     "problem:303": {
       "kind": "problem",
@@ -891,6 +891,17 @@
       "last_pushed_at": "2026-12-17T02:13:35.376Z",
       "language": "python",
       "lines": 118
+    },
+    "math:481": {
+      "kind": "math",
+      "id": "481",
+      "title": "Inverting a Classifier: the Langevin Update under a Gaussian Prior",
+      "difficulty": "hard",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/481",
+      "path": "math/0481-inverting-a-classifier-the-langevin-update-under-a-gaussian-prior",
+      "first_solved_at": "2026-12-19T06:26:06.437Z",
+      "last_pushed_at": "2026-12-19T06:26:06.437Z"
     }
   }
 }
